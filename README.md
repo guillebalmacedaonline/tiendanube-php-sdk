@@ -7,23 +7,13 @@ Installation
 ------------
 This SDK is mounted on top of [Requests for PHP](https://github.com/rmccue/Requests), so we recommend using [Composer](https://github.com/composer/composer) for installing.
 
-The original repository is no longer available, so the version listed on Packagist can't be downloaded. Add this copy as a repository in composer.json, along with the `tiendanube/php-sdk` requirement.
+The original `tiendanube/php-sdk` package can no longer be downloaded because its repository was removed. This copy replaces it:
 
-```json
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/guillebalmacedaonline/tiendanube-php-sdk"
-        }
-    ],
-    "require": {
-        "tiendanube/php-sdk": "^1.1"
-    }
-}
+```
+composer require guillebalmacedaonline/tiendanube-php-sdk
 ```
 
-Then run `composer install` or `composer update` to complete the installation.
+If your project already requires `tiendanube/php-sdk`, remove it from composer.json first. The classes and namespaces are the same.
 
 If you need an autoloader, you can use the one provided by Composer:
 

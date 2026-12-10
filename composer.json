@@ -1,9 +1,12 @@
 {
-    "name": "tiendanube/php-sdk",
+    "name": "guillebalmacedaonline/tiendanube-php-sdk",
     "description": "A PHP SDK for the Tienda Nube/Nuvem Shop API.",
     "license": "MIT",
     "require": {
         "rmccue/requests": ">=1.0"
+    },
+    "replace": {
+        "tiendanube/php-sdk": "self.version"
     },
     "autoload": {
         "psr-0": {"TiendaNube": "src/"}
